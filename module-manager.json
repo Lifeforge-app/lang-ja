@@ -3,16 +3,6 @@
   "description": "LifeForgeインスタンス用のUIベースのモジュールマネージャー",
   "category": "カテゴリ",
   "subsections": {
-    "modules": "モジュール",
-    "categories": "カテゴリ"
-  },
-  "buttons": {
-    "uninstall": "アンインストール",
-    "addTranslation": "翻訳を追加",
-    "addCategory": "カテゴリを追加",
-    "add category": "カテゴリを追加"
-  },
-  "subsectionTitleAndDesc": {
     "modules": {
       "title": "モジュール",
       "description": "LifeForgeインスタンスのモジュールをインストール、更新、削除します"
@@ -21,6 +11,12 @@
       "title": "カテゴリ",
       "description": "サイドバーのカテゴリを整理・並べ替えてナビゲーションをカスタマイズします"
     }
+  },
+  "buttons": {
+    "uninstall": "アンインストール",
+    "addTranslation": "翻訳を追加",
+    "addCategory": "カテゴリを追加",
+    "add category": "カテゴリを追加"
   },
   "items": {
     "category": "カテゴリ"

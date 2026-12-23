@@ -74,7 +74,8 @@
       "displayName": "表示名",
       "fontFamily": "フォントファミリー",
       "fontWeight": "フォントウェイト",
-      "fontFile": "フォントファイル"
+      "fontFile": "フォントファイル",
+      "previewText": "プレビューテキスト"
     },
     "modals": {
       "fontFamilySelector": "フォントファミリーセレクター",
@@ -155,5 +156,9 @@
     "colorHex": "カラーHex"
   },
   "notApplicable": "適用不可",
-  "unsupportedModulesWarning": "以下のモジュールは選択された言語をサポートしていません。"
+  "unsupportedModulesWarning": "以下のモジュールは選択された言語をサポートしていません。",
+  "applyThemeToLoginSelector": {
+    "title": "ログインページにテーマを適用",
+    "desc": "サインインページで選択した外観と言語を使用します。"
+  }
 }

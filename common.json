@@ -271,7 +271,8 @@
       "caution": "注意喚起",
       "tip": "ヒント",
       "important": "重要"
-    }
+    },
+    "viewMode": "表示形式"
   },
   "sidebar": {
     "buttons": {
@@ -295,28 +296,7 @@
     "action": {
       "create": "作成",
       "update": "更新",
-      "delete": "削除",
-      "rename": "名前変更",
-      "pin": "ピン留め",
-      "unpin": "ピン留め解除",
-      "archive": "アーカイブ",
-      "unarchive": "アーカイブ解除",
-      "remove": "削除",
-      "add": "追加",
-      "save": "保存",
-      "public": "公開",
-      "private": "非公開",
-      "replace": "置換",
-      "clearMedium": "クリア",
-      "thumbnail": "サムネイルを更新",
-      "generate": "生成",
-      "cleanedup": "クリーンアップ",
-      "summarized": "要約",
-      "unlock": "ロック解除",
-      "download": "ダウンロード",
-      "NASFilesReady": " ファイルのダウンロード準備ができました。NASにアクセスしてください。",
-      "addedToFavourites": "お気に入りに追加",
-      "removedFromFavourites": "お気に入りから削除"
+      "delete": "削除"
     },
     "redirected": "リダイレクトされました",
     "redirecting": "リダイレクト中...",
@@ -336,7 +316,10 @@
     "or": "または",
     "buttons": {
       "signIn": "サインイン",
-      "proceed": "進む"
+      "proceed": "進む",
+      "forgotPassword": "パスワードをお忘れですか？",
+      "resetPassword": "パスワードをリセット",
+      "backToSignIn": "サインインに戻る"
     },
     "inputs": {
       "emailOrUsername": {
@@ -398,7 +381,9 @@
       "invalidFields": "無効なフィールドです。有効なメールアドレスとパスワードを入力してください。",
       "quotaExceeded": "試行回数の上限に達しました。しばらくしてから再試行してください。",
       "unknownError": "不明なエラーです。しばらくしてから再試行してください。",
-      "invalidLoginAttempt": "無効なログイン試行です。再試行してください。"
+      "invalidLoginAttempt": "無効なログイン試行です。再試行してください。",
+      "passwordResetSent": "パスワードリセットリンクをアカウントのメールに送信しました。",
+      "passwordResetInvalid": "このリセットリンクは無効か期限切れです。新しいリンクをリクエストしてください。"
     },
     "qrLogin": {
       "title": "スキャンしてログイン",
@@ -416,7 +401,16 @@
       "scanQRCode": "QRコードをスキャンしてログイン",
       "invalidQR": "無効なQRコード",
       "sessionNotFound": "セッションが見つからないか期限切れです",
-      "alreadyApproved": "セッションは既に承認されています"
+      "alreadyApproved": "セッションは既に承認されています",
+      "close": "閉じる"
+    },
+    "resetPassword": {
+      "title": "パスワードをリセット",
+      "desc": "アカウントの新しいパスワードを選択してください。",
+      "invalidTitle": "無効なリセットリンク",
+      "invalidDesc": "このパスワードリセットリンクは無効か期限切れです。",
+      "successTitle": "パスワードをリセットしました",
+      "successDesc": "パスワードが更新されました。新しいパスワードでサインインできます。"
     }
   },
   "vault": {
@@ -464,6 +458,104 @@
           "failed": "OTP検証に失敗しました"
         }
       }
+    }
+  },
+  "recurring": {
+    "freqs": {
+      "yearly": "毎年",
+      "monthly": "毎月",
+      "weekly": "毎週",
+      "daily": "毎日",
+      "hourly": "毎時"
+    },
+    "onThe": {
+      "first": "第1",
+      "second": "第2",
+      "third": "第3",
+      "fourth": "第4",
+      "last": "最後"
+    },
+    "onTheDay": {
+      "weekday": "平日",
+      "day": "日",
+      "weekendDay": "週末"
+    },
+    "endTypes": {
+      "never": "なし",
+      "after": "回数後",
+      "on": "日付指定"
+    },
+    "inputs": {
+      "on": "日付",
+      "after": "回数",
+      "executions": "実行回数",
+      "durationUnit": "期間単位",
+      "durationAmount": "期間",
+      "frequency": "頻度",
+      "yearly": {
+        "exactDate": {
+          "title": "指定日に",
+          "inputs": {
+            "month": "月",
+            "date": "日"
+          }
+        },
+        "relativeDay": {
+          "title": "相対日に",
+          "inputs": {
+            "onThe": "第",
+            "onTheDay": "曜日",
+            "ofTheMonth": "月"
+          }
+        }
+      },
+      "monthly": {
+        "inputs": {
+          "every": "毎",
+          "months": "ヶ月"
+        },
+        "exactDate": {
+          "title": "指定日に",
+          "inputs": {
+            "date": "日"
+          }
+        },
+        "relativeDay": {
+          "title": "相対日に",
+          "inputs": {
+            "onThe": "第",
+            "onTheDay": "曜日"
+          }
+        }
+      },
+      "weekly": {
+        "inputs": {
+          "every": "毎",
+          "weeks": "週",
+          "onDays": "曜日"
+        }
+      },
+      "daily": {
+        "inputs": {
+          "every": "毎",
+          "days": "日"
+        }
+      },
+      "hourly": {
+        "inputs": {
+          "every": "毎",
+          "hours": "時間"
+        }
+      },
+      "endType": "終了"
+    },
+    "durationUnits": {
+      "minute": "分",
+      "hour": "時間",
+      "day": "日",
+      "week": "週間",
+      "month": "ヶ月",
+      "year": "年"
     }
   }
 }

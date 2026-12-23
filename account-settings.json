@@ -11,7 +11,15 @@
       "dateOfBirth": "生年月日",
       "twoFA": "二要素認証",
       "oauth": "OAuthプロバイダー",
-      "scanToLogin": "スキャンログイン"
+      "scanToLogin": "スキャンログイン",
+      "smtpHost": "SMTPホスト",
+      "smtpPort": "SMTPポート",
+      "smtpSecure": "安全な接続",
+      "smtpUsername": "SMTPユーザー名",
+      "smtpPassword": "SMTPパスワード",
+      "smtpFromName": "送信者名",
+      "smtpFromEmail": "送信元メールアドレス",
+      "smtpActions": "保存してテスト"
     },
     "desc": {
       "profilePicture": "プロフィール画像をアップロードしてアカウントをカスタマイズします。",
@@ -22,7 +30,16 @@
       "dateOfBirth": "生年月日を設定すると、サプライズがあります！",
       "twoFA": "システムへのログイン時に二要素認証を有効にします。",
       "oauth": "OAuthプロバイダーを設定して、サードパーティーログインを有効にします。",
-      "scanToLogin": "認証済みのデバイスで QR コードをスキャンしてログインできるようにします。"
+      "scanToLogin": "認証済みのデバイスで QR コードをスキャンしてログインできるようにします。",
+      "passwordReset": "アカウントのメールアドレスにパスワードリセットリンクを送信してパスワードを変更します。",
+      "smtpHost": "メール送信に使用するSMTPサーバーのホスト名。",
+      "smtpPort": "SMTPサーバーが待ち受けるポート。通常は587または465。",
+      "smtpSecure": "暗黙的TLSを有効にします（通常ポート465）。ポート587のSTARTTLSではオフにしてください。",
+      "smtpUsername": "SMTPサーバーの認証に使用するユーザー名。",
+      "smtpPassword": "SMTPユーザー名に対応するパスワード。",
+      "smtpFromName": "送信メールに表示される送信者名。",
+      "smtpFromEmail": "送信メールの送信元として使用するメールアドレス。",
+      "smtpActions": "SMTP設定を保存するか、接続確認用のテストメールを送信します。"
     },
     "empty": "未設定"
   },
@@ -55,11 +72,15 @@
     "oauthProvider": {
       "create": "OAuthプロバイダーを追加",
       "update": "OAuthプロバイダーを更新"
-    }
+    },
+    "testSmtp": "テストメールを送信"
   },
   "buttons": {
     "changePassword": "パスワードを変更",
-    "configure": "設定"
+    "configure": "設定",
+    "save": "保存",
+    "sendResetEmail": "リセットメールを送信",
+    "sendTestEmail": "テストメールを送信"
   },
   "inputs": {
     "dateOfBirth": "生年月日",
@@ -82,6 +103,39 @@
       "provider": "プロバイダー",
       "clientId": "クライアントID",
       "clientSecret": "クライアントシークレット"
+    },
+    "smtpHost": {
+      "label": "SMTPホスト",
+      "placeholder": "smtp.example.com"
+    },
+    "smtpPort": {
+      "label": "SMTPポート",
+      "placeholder": "587"
+    },
+    "smtpSecure": {
+      "label": "安全な接続を使用 (TLS/SSL)",
+      "description": "暗黙的TLSを有効にします（通常ポート465）。ポート587のSTARTTLSではオフにしてください。"
+    },
+    "smtpUsername": {
+      "label": "ユーザー名",
+      "placeholder": "SMTPユーザー名を入力"
+    },
+    "smtpPassword": {
+      "label": "パスワード",
+      "placeholder": "SMTPパスワードを入力",
+      "placeholderConfigured": "保存済みパスワードを保持するには空欄にしてください"
+    },
+    "smtpFromName": {
+      "label": "送信者名",
+      "placeholder": "LifeForge"
+    },
+    "smtpFromEmail": {
+      "label": "送信元メールアドレス",
+      "placeholder": "noreply@example.com"
+    },
+    "testRecipient": {
+      "label": "宛先メールアドレス",
+      "placeholder": "宛先メールアドレスを入力"
     }
   },
   "messages": {
@@ -92,6 +146,16 @@
     "oauth": {
       "changeConfirm": "OAuth認証情報を変更してもよろしいですか？",
       "changeAlert": "クライアントIDとシークレットを更新すると、既存のものと置き換わります。この操作は元に戻せません。"
+    },
+    "smtp": {
+      "saveSuccess": "SMTP設定を保存しました。",
+      "saveError": "SMTP設定の保存に失敗しました。",
+      "testSuccess": "テストメールを送信しました。",
+      "testError": "テストメールの送信に失敗しました。"
+    },
+    "passwordReset": {
+      "sent": "パスワードリセットリンクをアカウントのメールに送信しました。",
+      "error": "パスワードリセットメールの送信に失敗しました。"
     }
   },
   "misc": {
@@ -102,6 +166,15 @@
   },
   "tabs": {
     "personalInformation": "個人情報",
-    "accountAndSecurity": "アカウントとセキュリティ"
+    "accountAndSecurity": "アカウントとセキュリティ",
+    "smtpConfiguration": "SMTP設定"
+  },
+  "validation": {
+    "smtpHostRequired": "SMTPホストは必須です",
+    "smtpPortInvalid": "ポートは1から65535の整数である必要があります",
+    "smtpFromEmailRequired": "送信元メールアドレスは必須です",
+    "smtpFromEmailInvalid": "無効なメールアドレスです",
+    "smtpRecipientRequired": "宛先メールアドレスは必須です",
+    "smtpRecipientInvalid": "無効なメールアドレスです"
   }
 }
