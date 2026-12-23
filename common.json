@@ -1,6 +1,7 @@
 {
   "buttons": {
     "create": "作成",
+    "createAll": "すべて作成",
     "update": "更新",
     "edit": "編集",
     "rename": "名前変更",
