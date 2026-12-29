@@ -385,25 +385,6 @@
       "passwordResetSent": "パスワードリセットリンクをアカウントのメールに送信しました。",
       "passwordResetInvalid": "このリセットリンクは無効か期限切れです。新しいリンクをリクエストしてください。"
     },
-    "qrLogin": {
-      "title": "スキャンしてログイン",
-      "description": "別のデバイスを使用してアカウントにログインします。",
-      "expired": "QRコードの有効期限が切れました",
-      "clickToRefresh": "クリックして更新",
-      "approved": "ログインが承認されました！リダイレクト中...",
-      "waiting": "承認待ち...",
-      "approvalTitle": "ログインを承認",
-      "approvalDescription": "デバイスがあなたのアカウントへのログインを要求しています",
-      "browserInfo": "デバイス情報",
-      "approve": "ログインを承認",
-      "deny": "拒否",
-      "success": "ログインが正常に承認されました",
-      "scanQRCode": "QRコードをスキャンしてログイン",
-      "invalidQR": "無効なQRコード",
-      "sessionNotFound": "セッションが見つからないか期限切れです",
-      "alreadyApproved": "セッションは既に承認されています",
-      "close": "閉じる"
-    },
     "resetPassword": {
       "title": "パスワードをリセット",
       "desc": "アカウントの新しいパスワードを選択してください。",
